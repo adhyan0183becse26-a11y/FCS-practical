@@ -21,8 +21,15 @@ LEARNING OUTCOMES
 
 CONCEPTS USED
 --------------------------------------------------------------------
-  - <Write the key terms in your own words>
-  - <...>
+    - Process, PID (process ID) and PPID (parent process ID)
+  - fork(): creates a child process; returns 0 in the child, the child's PID in the
+    parent, and -1 on failure
+  - exec family (execlp): replaces the current process image with a new program
+  - wait(): makes the parent wait for the child and collect its exit status
+    (WIFEXITED, WEXITSTATUS)
+  - Parent-child relationship and the process life cycle (create, run, terminate)
+  - Zombie and orphan processes
+  - Observing processes with ps and pstree
 
 FILES IN THIS FOLDER
 --------------------------------------------------------------------
