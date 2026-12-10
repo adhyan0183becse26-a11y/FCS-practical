@@ -22,8 +22,13 @@ LEARNING OUTCOMES
 
 CONCEPTS USED
 --------------------------------------------------------------------
-  - <Write the key terms in your own words>
-  - <...>
+  - Local repository vs remote repository (GitHub)
+  - Remote name origin; git remote add and git remote -v
+  - git push: send local commits to GitHub; -u sets the upstream branch
+  - git pull: fetch and merge changes from the remote repository
+  - git clone: copy an existing repository to a new folder
+  - Branch main (git branch -M main)
+  - Authentication over HTTPS using a Personal Access Token instead of a password
 
 FILES IN THIS FOLDER
 --------------------------------------------------------------------
