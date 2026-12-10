@@ -21,8 +21,12 @@ LEARNING OUTCOMES
 
 CONCEPTS USED
 --------------------------------------------------------------------
-  - <Write the key terms in your own words>
-  - <...>
+  - Google Cloud Platform: project, billing/free trial and Compute Engine
+  - VM instance: zone, machine type (e2-micro) and boot image (Ubuntu 24.04 LTS)
+  - gcloud CLI: gcloud compute instances create, list, stop and delete
+  - Connecting to the VM over SSH (gcloud compute ssh)
+  - Running basic Linux commands on a cloud VM
+  - Stopping vs deleting an instance, and how running VMs are billed
 
 FILES IN THIS FOLDER
 --------------------------------------------------------------------
