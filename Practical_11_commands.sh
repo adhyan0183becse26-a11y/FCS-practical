@@ -1,10 +1,5 @@
 #!/bin/bash
 # Practical 11 - Cloud VM on Google Compute Engine
-# <YOUR NAME> | <YOUR ROLL NO> | <YOUR GROUP> | Fundamentals of Computer Science (26CSE0107)
-# Run section by section and take a screenshot of each output.
-
-# Prerequisite: a Google Cloud project with billing/free trial enabled.
-# You can do the same steps in the console (Compute Engine > VM instances > Create instance).
 
 # 1. Set up the CLI
 gcloud auth login
