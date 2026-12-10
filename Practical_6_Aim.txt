@@ -21,8 +21,14 @@ LEARNING OUTCOMES
 
 CONCEPTS USED
 --------------------------------------------------------------------
-  - <Write the key terms in your own words>
-  - <...>
+    - Virtual memory, physical memory (RAM) and swap space
+  - Memory commands: free (-h, -m) and vmstat (memory, swap, I/O, CPU statistics);
+    /proc/meminfo
+  - Process memory layout: heap and program break
+  - sbrk(): moves the program break to grow or shrink the heap
+  - malloc() and free(): dynamic memory allocation and release
+  - VSZ (virtual size) vs RSS (resident set size) of a process
+  - Memory is allocated virtually first and becomes resident only when it is used
 
 FILES IN THIS FOLDER
 --------------------------------------------------------------------
