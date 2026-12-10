@@ -1,0 +1,59 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+====================================================================
+Practical No. : 1
+Student       : Adhyan Sood
+Roll No.      : 2610990183
+Group         : GROUP 10 (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+a) Installation: Configuration & Customisations of Linux
+b) Introduction to GCC compiler: Basics of GCC, Compilation of program,
+   Execution of program
+c) Time stamping, Automating the execution using makefile
+
+LEARNING OUTCOMES
+--------------------------------------------------------------------
+Part (a) - Linux installation
+  1. Set up a virtual machine in Oracle VirtualBox for a Linux guest OS.
+  2. Allocate RAM, CPU cores and virtual disk space to the VM.
+  3. Install Ubuntu from an ISO image and create the first user account.
+  4. Verify the installation and enable Guest Additions.
+
+Part (b) - GCC compiler
+  1. Install GCC (build-essential) and check its version.
+  2. Write, compile and run a simple C program.
+  3. Explain the four stages of compilation: preprocessing, compilation,
+     assembly and linking.
+  4. Use the flags -E, -S, -c, -o and -Wall.
+
+Part (c) - Makefile and time stamping
+  1. Build a multi-file C program that uses a header file.
+  2. Write a Makefile with targets, dependencies and rules.
+  3. Explain how make uses file timestamps to rebuild only changed files.
+  4. Use make and make clean.
+
+CONCEPTS USED
+--------------------------------------------------------------------
+  - <Write the key terms in your own words, e.g. virtual machine, ISO image,
+    Guest Additions>
+  - <e.g. GCC stages and flags>
+  - <e.g. Makefile target, dependency, rule, timestamp>
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_1_Aim.txt            - this file (aim and learning outcomes)
+  Practical_1_Output.pdf         - output screenshots of parts a, b and c
+  1a_linux_install/1a_commands.sh - commands used in part (a)
+  1b_gcc/1b_commands.sh          - commands used in part (b)
+  1b_gcc/hello.c                 - first C program
+  1c_makefile/                   - add.c, sub.c, mul.c, calc.h, main.c, Makefile
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open a terminal on your Ubuntu VM, go to the Practical_01 folder and run the
+commands in each .sh file one section at a time. For part (c), keep all .c
+and .h files and the Makefile in the same folder (1c_makefile) before
+running make.
