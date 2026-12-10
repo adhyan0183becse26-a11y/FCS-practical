@@ -1,7 +1,5 @@
 #!/bin/bash
 # Practical 7 - Version control with Git (local)
-# <YOUR NAME> | <YOUR ROLL NO> | <YOUR GROUP> | Fundamentals of Computer Science (26CSE0107)
-# Run section by section and take a screenshot of each output.
 
 # 1. Install and configure
 sudo apt install git -y
