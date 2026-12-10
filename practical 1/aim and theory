@@ -37,11 +37,16 @@ Part (c) - Makefile and time stamping
 
 CONCEPTS USED
 --------------------------------------------------------------------
-  - <Write the key terms in your own words, e.g. virtual machine, ISO image,
-    Guest Additions>
-  - <e.g. GCC stages and flags>
-  - <e.g. Makefile target, dependency, rule, timestamp>
-
+   - Virtual machine, host and guest OS, ISO image, Oracle VirtualBox; allocating RAM,
+    CPU cores and a virtual disk; Guest Additions (screen scaling, clipboard sharing)
+  - GCC toolchain and its four stages: preprocessing (-E), compilation (-S),
+    assembly (-c) and linking; flags -o and -Wall
+  - Installing and checking GCC (sudo apt install build-essential, gcc --version)
+  - Compiling and running a C program (gcc hello.c, ./a.out)
+  - Multi-file C program using a header file (calc.h) with add(), sub() and mul()
+  - Makefile: targets, dependencies and rules; make and make clean
+  - Time stamping: make compares file timestamps and rebuilds only the files
+    changed since the last build
 FILES IN THIS FOLDER
 --------------------------------------------------------------------
   Practical_1_Aim.txt            - this file (aim and learning outcomes)
