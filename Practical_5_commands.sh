@@ -1,7 +1,6 @@
 #!/bin/bash
 # Practical 5 - Process creation and management: fork(), exec(), wait()
-# <YOUR NAME> | <YOUR ROLL NO> | <YOUR GROUP> | Fundamentals of Computer Science (26CSE0107)
-# Run section by section and take a screenshot of each output.
+
 
 # 1. Compile the three programs (keep the .c files in this folder)
 gcc -Wall fork_demo.c -o fork_demo
