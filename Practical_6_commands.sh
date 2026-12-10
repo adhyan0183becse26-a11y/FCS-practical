@@ -1,7 +1,6 @@
 #!/bin/bash
 # Practical 6 - Linux memory management: free, vmstat, malloc, sbrk
-# <YOUR NAME> | <YOUR ROLL NO> | <YOUR GROUP> | Fundamentals of Computer Science (26CSE0107)
-# Run section by section and take a screenshot of each output.
+
 
 # 1. System memory
 free -h
