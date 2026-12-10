@@ -21,9 +21,16 @@ LEARNING OUTCOMES
 
 CONCEPTS USED
 --------------------------------------------------------------------
-  - <Write the key terms in your own words>
-  - <...>
-
+  - Cloud computing: on-demand resources over the internet, pay-as-you-go,
+    scalability and elasticity
+  - IaaS (Infrastructure as a Service): you manage OS, software and updates;
+    example: virtual machines on Google Compute Engine or AWS EC2
+  - PaaS (Platform as a Service): you deploy code, the provider manages OS and
+    runtime; example: Google App Engine, Heroku
+  - SaaS (Software as a Service): you only use the finished application;
+    example: Gmail, Google Docs, Microsoft 365
+  - Who manages what in each model (shared responsibility)
+  - Comparison on control, flexibility and effort
 FILES IN THIS FOLDER
 --------------------------------------------------------------------
   Practical_10_Aim.txt            - this file (aim and learning outcomes)
