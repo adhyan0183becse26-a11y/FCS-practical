@@ -1,11 +1,12 @@
 FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
 ====================================================================
 Practical No. : 2
-Student       : <YOUR NAME>
-Roll No.      : <YOUR ROLL NO>
-Group         : <YOUR GROUP> (Sem: 1st, BE CSE)
+Student       : Adhyan Sood
+Roll No.      : 2610990183
+Group         : GROUP 10 (Sem: 1st, BE CSE)
 Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
 University    : Chitkara University, Punjab
+
 
 AIM
 --------------------------------------------------------------------
