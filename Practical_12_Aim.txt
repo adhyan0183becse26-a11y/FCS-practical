@@ -21,8 +21,14 @@ LEARNING OUTCOMES
 
 CONCEPTS USED
 --------------------------------------------------------------------
-  - <Write the key terms in your own words>
-  - <...>
+  - Virtualization: running multiple operating systems on one physical machine
+  - Hypervisor: Oracle VirtualBox is a Type 2 (hosted) hypervisor
+  - Host OS and guest OS
+  - VM settings: RAM, CPU cores, video memory, virtual disk (VDI) and NAT networking
+  - Installing Ubuntu from an ISO image
+  - VBoxManage: command-line management of VirtualBox (createvm, modifyvm,
+    createmedium, storagectl, storageattach, startvm, controlvm)
+  - Guest Additions and verifying the guest with systemd-detect-virt
 
 FILES IN THIS FOLDER
 --------------------------------------------------------------------
