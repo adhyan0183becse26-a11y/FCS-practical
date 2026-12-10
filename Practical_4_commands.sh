@@ -1,7 +1,6 @@
 #!/bin/bash
 # Practical 4 - Basic and user status commands
-# <YOUR NAME> | <YOUR ROLL NO> | <YOUR GROUP> | Fundamentals of Computer Science (26CSE0107)
-# Run section by section and take a screenshot of each output.
+
 
 # 1. User and session information
 whoami
