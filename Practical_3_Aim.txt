@@ -21,8 +21,13 @@ LEARNING OUTCOMES
 
 CONCEPTS USED
 --------------------------------------------------------------------
-  - <Write the key terms in your own words>
-  - <...>
+   - Linux directory hierarchy: root (/), home (~), current (.), parent (..)
+  - pwd: print the current working directory
+  - cd: change directory using absolute and relative paths; cd - returns to the
+    previous directory
+  - mkdir: create directories; -p creates nested parent directories, -v is verbose
+  - rmdir: remove empty directories only; -p removes parent directories too
+  - Why rmdir fails on a non-empty directory (rm -r is needed for that)
 
 FILES IN THIS FOLDER
 --------------------------------------------------------------------
