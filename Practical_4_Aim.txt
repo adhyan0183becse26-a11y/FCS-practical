@@ -22,8 +22,13 @@ LEARNING OUTCOMES
 
 CONCEPTS USED
 --------------------------------------------------------------------
-  - <Write the key terms in your own words>
-  - <...>
+   - User and session information: whoami, id (UID, GID, groups), who, tty
+  - Privileges: root user, su (switch user), sudo (run one command as root)
+  - Getting help: man (manual pages), help (shell built-ins), --help option
+  - history: list previously typed commands
+  - System information: uname (kernel details), hostname, uptime, free (memory),
+    date and cal (time and calendar)
+  - clear (clear the terminal screen) and reboot (restart the system)
 
 FILES IN THIS FOLDER
 --------------------------------------------------------------------
