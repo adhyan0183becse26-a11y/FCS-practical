@@ -1,7 +1,4 @@
 #!/bin/bash
-# Practical 10 - Cloud computing service models: IaaS, PaaS, SaaS
-# <YOUR NAME> | <YOUR ROLL NO> | <YOUR GROUP> | Fundamentals of Computer Science (26CSE0107)
-# Run section by section and take a screenshot of each output.
 
 # IaaS: you get a raw VM and manage OS, software and updates yourself.
 # Run these on the Ubuntu VM (cloud or local) to show what YOU control:
