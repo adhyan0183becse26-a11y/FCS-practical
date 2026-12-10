@@ -1,7 +1,5 @@
 #!/bin/bash
 # Practical 3 - Directory-oriented commands
-# <YOUR NAME> | <YOUR ROLL NO> | <YOUR GROUP> | Fundamentals of Computer Science (26CSE0107)
-# Run section by section and take a screenshot of each output.
 
 # 1. Where am I?
 pwd
