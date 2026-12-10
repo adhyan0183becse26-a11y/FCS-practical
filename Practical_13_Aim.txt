@@ -21,9 +21,13 @@ LEARNING OUTCOMES
 
 CONCEPTS USED
 --------------------------------------------------------------------
-  - <Write the key terms in your own words>
-  - <...>
-
+  - Performance monitoring: CPU, memory, disk and process activity
+  - uptime and load average; nproc and lscpu for CPU details
+  - top and htop: live view of processes, CPU and memory use
+  - ps aux with --sort: finding the processes using the most CPU or memory
+  - free and vmstat: memory, swap, run queue, I/O and CPU statistics
+  - iostat (sysstat package): disk reads, writes and utilisation
+  - df -h: disk space usage
 FILES IN THIS FOLDER
 --------------------------------------------------------------------
   Practical_13_Aim.txt            - this file (aim and learning outcomes)
