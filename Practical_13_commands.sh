@@ -1,7 +1,5 @@
 #!/bin/bash
 # Practical 13 - System performance monitoring
-# <YOUR NAME> | <YOUR ROLL NO> | <YOUR GROUP> | Fundamentals of Computer Science (26CSE0107)
-# Run section by section and take a screenshot of each output.
 
 # 1. Install the tools
 sudo apt update
