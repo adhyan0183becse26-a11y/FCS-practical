@@ -1,7 +1,5 @@
 #!/bin/bash
 # Practical 8 - Basic Linux command-line operations
-# <YOUR NAME> | <YOUR ROLL NO> | <YOUR GROUP> | Fundamentals of Computer Science (26CSE0107)
-# Run section by section and take a screenshot of each output.
 
 # 1. Workspace
 mkdir -p ~/cli_lab/notes && cd ~/cli_lab
