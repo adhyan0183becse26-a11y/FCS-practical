@@ -1,10 +1,5 @@
 #!/bin/bash
 # Practical 9 - GitHub repository: synchronising local and remote
-# <YOUR NAME> | <YOUR ROLL NO> | <YOUR GROUP> | Fundamentals of Computer Science (26CSE0107)
-# Run section by section and take a screenshot of each output.
-
-# Before starting: create an EMPTY repository on github.com (no README), e.g. fcs-practicals.
-# GitHub asks for a Personal Access Token (not your password) when you push over HTTPS.
 
 # 1. Local repository
 mkdir -p ~/fcs_github && cd ~/fcs_github
