@@ -21,8 +21,12 @@ LEARNING OUTCOMES
 
 CONCEPTS USED
 --------------------------------------------------------------------
-  - <Write the key terms in your own words>
-  - <...>
+   - File management: touch, cp, mv, rm
+  - Directory operations: mkdir, ls -R, cd
+  - Viewing file contents: cat, head, tail, wc
+  - Searching: grep (-n, -i) for text inside files, find (-name, -type) for files
+  - Getting help: man, --help, help, type, which
+  - Creating file content with echo and printf
 
 FILES IN THIS FOLDER
 --------------------------------------------------------------------
