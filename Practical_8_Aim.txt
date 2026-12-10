@@ -1,0 +1,36 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+====================================================================
+Practical No. : 8
+Student       : <YOUR NAME>
+Roll No.      : <YOUR ROLL NO>
+Group         : <YOUR GROUP> (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Basic Linux command-line operations: file management, directory navigation, file
+viewing and command help.
+
+LEARNING OUTCOMES
+--------------------------------------------------------------------
+  1. Create, copy, move and delete files and directories from the command line.
+  2. View file contents with cat, head, tail and wc.
+  3. Search for files and text with find and grep.
+  4. Find help using man, --help, help and which/type.
+
+CONCEPTS USED
+--------------------------------------------------------------------
+  - <Write the key terms in your own words>
+  - <...>
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_8_Aim.txt            - this file (aim and learning outcomes)
+  Practical_8_commands.sh        - commands used in this practical
+  Practical_8_Output.pdf         - output screenshots of this practical
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open a terminal on your Ubuntu machine, go to this folder and run the commands in
+Practical_8_commands.sh one section at a time.

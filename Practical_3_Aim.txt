@@ -1,0 +1,35 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+====================================================================
+Practical No. : 3
+Student       : <YOUR NAME>
+Roll No.      : <YOUR ROLL NO>
+Group         : <YOUR GROUP> (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Directory-oriented commands: cd, pwd, mkdir, rmdir and their options.
+
+LEARNING OUTCOMES
+--------------------------------------------------------------------
+  1. Show the current working directory with pwd.
+  2. Move between directories with cd (., .., ~, -, absolute and relative paths).
+  3. Create single and nested directories with mkdir and mkdir -p.
+  4. Remove empty directories with rmdir and understand why non-empty ones fail.
+
+CONCEPTS USED
+--------------------------------------------------------------------
+  - <Write the key terms in your own words>
+  - <...>
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_3_Aim.txt            - this file (aim and learning outcomes)
+  Practical_3_commands.sh        - commands used in this practical
+  Practical_3_Output.pdf         - output screenshots of this practical
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open a terminal on your Ubuntu machine, go to this folder and run the commands in
+Practical_3_commands.sh one section at a time.

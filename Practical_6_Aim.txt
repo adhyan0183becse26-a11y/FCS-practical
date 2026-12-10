@@ -1,0 +1,37 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+====================================================================
+Practical No. : 6
+Student       : <YOUR NAME>
+Roll No.      : <YOUR ROLL NO>
+Group         : <YOUR GROUP> (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Linux memory management commands: free, vmstat; memory allocation system calls
+(malloc, sbrk).
+
+LEARNING OUTCOMES
+--------------------------------------------------------------------
+  1. Read memory usage with free and vmstat.
+  2. Explain how sbrk() moves the program break (heap boundary).
+  3. Allocate and release heap memory with malloc() and free().
+  4. Compare virtual memory size (VSZ) and resident memory (RSS) of a process.
+
+CONCEPTS USED
+--------------------------------------------------------------------
+  - <Write the key terms in your own words>
+  - <...>
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_6_Aim.txt            - this file (aim and learning outcomes)
+  Practical_6_commands.sh        - commands used in this practical
+  Practical_6_Output.pdf         - output screenshots of this practical
+  sbrk_demo.c                    - C source file
+  malloc_demo.c                  - C source file
+
+HOW TO RUN
+--------------------------------------------------------------------
+Compile and run the programs as shown in Practical_6_commands.sh.

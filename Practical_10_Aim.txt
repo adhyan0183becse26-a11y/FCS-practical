@@ -1,0 +1,35 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+====================================================================
+Practical No. : 10
+Student       : <YOUR NAME>
+Roll No.      : <YOUR ROLL NO>
+Group         : <YOUR GROUP> (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Cloud computing service models: IaaS, PaaS and SaaS.
+
+LEARNING OUTCOMES
+--------------------------------------------------------------------
+  1. Define IaaS, PaaS and SaaS and say who manages what in each model.
+  2. Give a real example of each model.
+  3. Show what the user controls on an IaaS virtual machine.
+  4. Compare the three models on control, flexibility and effort.
+
+CONCEPTS USED
+--------------------------------------------------------------------
+  - <Write the key terms in your own words>
+  - <...>
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_10_Aim.txt            - this file (aim and learning outcomes)
+  Practical_10_commands.sh        - commands used in this practical
+  Practical_10_Output.pdf         - output screenshots of this practical
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open a terminal on your Ubuntu machine, go to this folder and run the commands in
+Practical_10_commands.sh one section at a time.

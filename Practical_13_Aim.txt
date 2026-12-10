@@ -1,0 +1,36 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+====================================================================
+Practical No. : 13
+Student       : <YOUR NAME>
+Roll No.      : <YOUR ROLL NO>
+Group         : <YOUR GROUP> (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+System performance monitoring using top, htop, vmstat, iostat and free (CPU,
+memory, disk and processes).
+
+LEARNING OUTCOMES
+--------------------------------------------------------------------
+  1. Monitor running processes and CPU use with top and htop.
+  2. Read memory statistics with free and vmstat.
+  3. Check disk activity with iostat and disk space with df.
+  4. Spot the processes using the most CPU and memory.
+
+CONCEPTS USED
+--------------------------------------------------------------------
+  - <Write the key terms in your own words>
+  - <...>
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_13_Aim.txt            - this file (aim and learning outcomes)
+  Practical_13_commands.sh        - commands used in this practical
+  Practical_13_Output.pdf         - output screenshots of this practical
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open a terminal on your Ubuntu machine, go to this folder and run the commands in
+Practical_13_commands.sh one section at a time.

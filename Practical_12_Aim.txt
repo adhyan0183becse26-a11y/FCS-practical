@@ -1,0 +1,35 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+====================================================================
+Practical No. : 12
+Student       : <YOUR NAME>
+Roll No.      : <YOUR ROLL NO>
+Group         : <YOUR GROUP> (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Virtualization: creating and using a virtual machine (Ubuntu on Oracle VirtualBox).
+
+LEARNING OUTCOMES
+--------------------------------------------------------------------
+  1. Explain virtualization, host, guest and hypervisor.
+  2. Create and configure a VM (RAM, CPU, disk, network) in VirtualBox.
+  3. Install Ubuntu in the VM from an ISO image.
+  4. Manage the VM with VBoxManage and verify the guest system.
+
+CONCEPTS USED
+--------------------------------------------------------------------
+  - <Write the key terms in your own words>
+  - <...>
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_12_Aim.txt            - this file (aim and learning outcomes)
+  Practical_12_commands.sh        - commands used in this practical
+  Practical_12_Output.pdf         - output screenshots of this practical
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open a terminal on your Ubuntu machine, go to this folder and run the commands in
+Practical_12_commands.sh one section at a time.

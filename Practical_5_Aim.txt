@@ -1,0 +1,38 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+====================================================================
+Practical No. : 5
+Student       : <YOUR NAME>
+Roll No.      : <YOUR ROLL NO>
+Group         : <YOUR GROUP> (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Process creation and management using system calls: fork(), exec(), wait();
+parent-child relationships and process lifecycle in Linux.
+
+LEARNING OUTCOMES
+--------------------------------------------------------------------
+  1. Create a child process using fork() and tell parent and child apart by the return value.
+  2. Replace a process image with a new program using exec().
+  3. Make a parent wait for its child with wait() and read the exit status.
+  4. Observe process IDs (PID) and parent process IDs (PPID).
+
+CONCEPTS USED
+--------------------------------------------------------------------
+  - <Write the key terms in your own words>
+  - <...>
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_5_Aim.txt            - this file (aim and learning outcomes)
+  Practical_5_commands.sh        - commands used in this practical
+  Practical_5_Output.pdf         - output screenshots of this practical
+  fork_demo.c                    - C source file
+  wait_demo.c                    - C source file
+  exec_demo.c                    - C source file
+
+HOW TO RUN
+--------------------------------------------------------------------
+Compile with gcc as shown in Practical_5_commands.sh, then run each program.

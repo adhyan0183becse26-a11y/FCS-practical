@@ -1,0 +1,36 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+====================================================================
+Practical No. : 11
+Student       : <YOUR NAME>
+Roll No.      : <YOUR ROLL NO>
+Group         : <YOUR GROUP> (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Cloud-based virtual machine: creating an Ubuntu VM on Google Cloud Compute Engine
+and performing basic Linux operations.
+
+LEARNING OUTCOMES
+--------------------------------------------------------------------
+  1. Create a Compute Engine VM instance with an Ubuntu image.
+  2. Connect to the VM over SSH.
+  3. Run basic Linux commands on the cloud VM.
+  4. Stop and delete the VM to avoid charges.
+
+CONCEPTS USED
+--------------------------------------------------------------------
+  - <Write the key terms in your own words>
+  - <...>
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_11_Aim.txt            - this file (aim and learning outcomes)
+  Practical_11_commands.sh        - commands used in this practical
+  Practical_11_Output.pdf         - output screenshots of this practical
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open a terminal on your Ubuntu machine, go to this folder and run the commands in
+Practical_11_commands.sh one section at a time.

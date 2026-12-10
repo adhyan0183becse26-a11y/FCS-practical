@@ -1,0 +1,37 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+====================================================================
+Practical No. : 2
+Student       : <YOUR NAME>
+Roll No.      : <YOUR ROLL NO>
+Group         : <YOUR GROUP> (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+Basic Commands of Linux OS: Navigation (ls, cd), File manipulation (cp, mv, rm),
+and Viewing (cat, less), whereis, whatis and their options.
+
+LEARNING OUTCOMES
+--------------------------------------------------------------------
+  1. Navigate the directory tree using absolute and relative paths with cd and ls.
+  2. Copy, move, rename and remove files using cp, mv and rm.
+  3. View files with cat (whole file) and less (paginated).
+  4. Locate commands and their documentation with whereis and whatis.
+  5. Use options such as -l, -a, -r, -i, -v and -f safely.
+
+CONCEPTS USED
+--------------------------------------------------------------------
+  - <Write the key terms in your own words>
+  - <...>
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_2_Aim.txt            - this file (aim and learning outcomes)
+  Practical_2_commands.sh        - commands used in this practical
+  Practical_2_Output.pdf         - output screenshots of this practical
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open a terminal on your Ubuntu machine, go to this folder and run the commands in
+Practical_2_commands.sh one section at a time.

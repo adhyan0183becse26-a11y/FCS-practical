@@ -1,0 +1,36 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107) - PRACTICAL FILE
+====================================================================
+Practical No. : 9
+Student       : <YOUR NAME>
+Roll No.      : <YOUR ROLL NO>
+Group         : <YOUR GROUP> (Sem: 1st, BE CSE)
+Faculty       : Dr. Sunil Gupta (Associate Professor, CSE)
+University    : Chitkara University, Punjab
+
+AIM
+--------------------------------------------------------------------
+GitHub repository: creating and synchronizing local and remote repositories using
+Git commands.
+
+LEARNING OUTCOMES
+--------------------------------------------------------------------
+  1. Create a repository on GitHub and connect it to a local repository.
+  2. Push local commits to GitHub with git push.
+  3. Fetch and merge remote changes with git pull.
+  4. Copy an existing repository with git clone.
+
+CONCEPTS USED
+--------------------------------------------------------------------
+  - <Write the key terms in your own words>
+  - <...>
+
+FILES IN THIS FOLDER
+--------------------------------------------------------------------
+  Practical_9_Aim.txt            - this file (aim and learning outcomes)
+  Practical_9_commands.sh        - commands used in this practical
+  Practical_9_Output.pdf         - output screenshots of this practical
+
+HOW TO RUN
+--------------------------------------------------------------------
+Open a terminal on your Ubuntu machine, go to this folder and run the commands in
+Practical_9_commands.sh one section at a time.
