@@ -1,10 +1,4 @@
 #!/bin/bash
-# Practical 12 - Virtualization with Oracle VirtualBox
-# <YOUR NAME> | <YOUR ROLL NO> | <YOUR GROUP> | Fundamentals of Computer Science (26CSE0107)
-# Run section by section and take a screenshot of each output.
-
-# You can do all of this in the VirtualBox GUI (New > settings > Start).
-# Section A runs on the HOST (needs VBoxManage in PATH). Section B runs INSIDE the guest.
 
 # ---------- A. Host: create and manage the VM ----------
 VBoxManage --version
