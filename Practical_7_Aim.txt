@@ -21,8 +21,15 @@ LEARNING OUTCOMES
 
 CONCEPTS USED
 --------------------------------------------------------------------
-  - <Write the key terms in your own words>
-  - <...>
+  - Version control system and why it is used (history, backup, collaboration)
+  - Git repository, working directory, staging area and commit
+  - git config: setting user name and email
+  - git init: create a repository
+  - git status: show the state of files
+  - git add: stage changes; git commit -m: save a snapshot with a message
+  - git diff: compare changes; git log and git log --oneline: view history;
+    git show: see one commit
+  - HEAD: pointer to the latest commit
 
 FILES IN THIS FOLDER
 --------------------------------------------------------------------
