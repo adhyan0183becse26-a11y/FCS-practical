@@ -23,9 +23,12 @@ LEARNING OUTCOMES
 
 CONCEPTS USED
 --------------------------------------------------------------------
-  - <Write the key terms in your own words>
-  - <...>
-
+  - Navigation with absolute and relative paths: pwd, cd, ls (-l, -a, -h, -R, -t)
+  - File manipulation: cp, mv, rm with options -r, -i, -v, -f
+  - Output redirection with > (overwrite) and >> (append)
+  - Viewing files: cat (-n, -b) for the whole file, less for page-by-page viewing
+  - Locating commands and documentation: whereis and whatis
+  - Safe deletion with rm -i, because deleted files do not go to a trash
 FILES IN THIS FOLDER
 --------------------------------------------------------------------
   Practical_2_Aim.txt            - this file (aim and learning outcomes)
