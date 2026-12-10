@@ -1,7 +1,6 @@
 #!/bin/bash
 # Practical 2 - Basic Linux commands: navigation, file manipulation, viewing
-# <YOUR NAME> | <YOUR ROLL NO> | <YOUR GROUP> | Fundamentals of Computer Science (26CSE0107)
-# Run section by section and take a screenshot of each output.
+
 
 # 1. Setup and navigation
 pwd
