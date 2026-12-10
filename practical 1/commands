@@ -1,0 +1,127 @@
+#!/bin/bash
+# Practical 1 - Linux installation, GCC compiler, Makefile and time stamping
+############################################################
+# PART (a): Verify the Linux installation
+############################################################
+uname -a                      # kernel and system information
+lsb_release -a                # distribution name and version
+cat /etc/os-release           # same details from the release file
+whoami                        # current user
+df -h /                       # disk space of the virtual disk
+free -h                       # RAM visible to the VM
+nproc                         # CPU cores given to the VM
+
+############################################################
+# PART (b): GCC compiler
+############################################################
+
+# 1. Install and check GCC
+sudo apt update
+sudo apt install build-essential -y
+gcc --version
+
+# 2. Create the first C program
+cat > hello.c << 'EOF'
+#include <stdio.h>
+
+int main(void)
+{
+    printf("Hello, World!\n");
+    return 0;
+}
+EOF
+
+# 3. Compile and run in one step
+gcc hello.c                   # produces a.out
+./a.out
+
+# 4. Compile with a chosen output name and warnings on
+gcc -Wall hello.c -o hello
+./hello
+
+# 5. The four stages of compilation, one at a time
+gcc -E hello.c -o hello.i     # preprocessing   -> hello.i
+gcc -S hello.i -o hello.s     # compilation     -> hello.s (assembly code)
+gcc -c hello.s -o hello.o     # assembly        -> hello.o (object file)
+gcc hello.o -o hello_final    # linking         -> executable
+./hello_final
+ls -l hello.i hello.s hello.o hello_final
+
+############################################################
+# PART (c): Makefile and time stamping
+
+mkdir -p 1c_makefile && cd 1c_makefile
+
+# 1. Header file
+cat > calc.h << 'EOF'
+#ifndef CALC_H
+#define CALC_H
+
+int add(int a, int b);
+int sub(int a, int b);
+int mul(int a, int b);
+
+#endif
+EOF
+
+# 2. Function files
+cat > add.c << 'EOF'
+#include "calc.h"
+
+int add(int a, int b)
+{
+    return a + b;
+}
+EOF
+
+cat > sub.c << 'EOF'
+#include "calc.h"
+
+int sub(int a, int b)
+{
+    return a - b;
+}
+EOF
+
+cat > mul.c << 'EOF'
+#include "calc.h"
+
+int mul(int a, int b)
+{
+    return a * b;
+}
+EOF
+
+# 3. Main program
+cat > main.c << 'EOF'
+#include <stdio.h>
+#include "calc.h"
+
+int main(void)
+{
+    printf("Add: %d\n", add(8, 4));
+    printf("Sub: %d\n", sub(8, 4));
+    printf("Mul: %d\n", mul(8, 4));
+    return 0;
+}
+EOF
+
+# 4. Makefile (the recipe lines MUST start with a TAB, not spaces)
+printf 'test: main.o add.o sub.o mul.o\n\tgcc main.o add.o sub.o mul.o -o test\n\nmain.o: main.c calc.h\n\tgcc -c main.c\n\nadd.o: add.c calc.h\n\tgcc -c add.c\n\nsub.o: sub.c calc.h\n\tgcc -c sub.c\n\nmul.o: mul.c calc.h\n\tgcc -c mul.c\n\nclean:\n\trm -f *.o test\n' > Makefile
+cat -A Makefile | head -5     # check that ^I (TAB) appears before each gcc/rm line
+
+# 5. Build and run
+make
+./test
+
+# 6. Time stamping demonstration
+ls -l --time-style=full-iso   # note the timestamps of all files
+make                          # "make: 'test' is up to date." (nothing rebuilt)
+touch sub.c                   # update the timestamp of sub.c only
+ls -l --time-style=full-iso   # sub.c is now newer than sub.o
+make                          # only sub.c is recompiled and test is relinked
+./test
+
+# 7. Clean up build files
+make clean
+ls
